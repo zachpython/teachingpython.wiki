@@ -1,5 +1,7 @@
 When I first started learning Python I wasn't good. There were many times I wanted to give up but I stuck it out. You will eventually understand this programming language if you stick with it. 
 
+Accept that there will be people that can pick concepts up faster, type faster, etc. Just stick with it. 
+
 https://www.psychologytoday.com/us/basics/growth-mindset
 
 
