@@ -9,3 +9,6 @@ Teach:
 
 Smart contract development: 
 * Use python as a starter language and use the principles I teach to learn smart contract programming. 
+
+Blockchain development: 
+* The blockchain may change many industries such as finance and real estate. 
