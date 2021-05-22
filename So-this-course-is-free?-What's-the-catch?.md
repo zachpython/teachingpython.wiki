@@ -5,3 +5,7 @@ I went to college and paid thousands per year and never got to use my accounting
 I know I've done my job well if my student applies my principles to another programming language. If they were to form their own school for let's say smart contract development, I may be open to cross marketing our schools. 
 
 The bottom line is I'm not twisting anyone's arm to paying me. If only 1 person avoids working in the food industry my mission is complete. We're living in an interesting point in time where technology is disrupting sacred institutions such as banks and colleges. Welcome to the journey!
+
+PS 
+Breaking out of Homeostasis by Ludvig Sunstrom is an excellent book that contains career advice to future proof your career. Mikael Syding, the European Hedge Fund Manager of the decade wrote the foreword. 
+https://amzn.to/3wrZJJK (affiliate link)
