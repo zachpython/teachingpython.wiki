@@ -4,4 +4,4 @@ In May 2019 I signed up for Lambda School's data science and machine learning co
 
 It's my belief that nearly anybody can program in Python, which is a great beginner programming language. 
 
-I'm not getting paid, although I may include affiliate links in the future. Please be respectful and I do listen to criticism. But being disrespectful will not be tolerated as I'm not twisting your arm to attend these free classes. I am only human at the end of the day, some people will not like me for various reasons such as teaching style, communication style, or that I dress business casual. 
+I'm not getting paid, although I may include affiliate links in the future. Please be respectful and I do listen to criticism. But being disrespectful will not be tolerated as I'm not twisting your arm to attend these free classes. I am only human at the end of the day, some people will not like me for various reasons such as teaching style, communication style, or that I dress business casual with a balaclava. I'm wearing a balaclava to remain private. 
