@@ -4,4 +4,10 @@ In May 2019 I signed up for Lambda School's data science and machine learning co
 
 It's my belief that nearly anybody can program in Python, which is a great beginner programming language. 
 
-I'm not getting paid, although I may include affiliate links in the future. Please be respectful and I do listen to criticism. But being disrespectful will not be tolerated as I'm not twisting your arm to attend these free classes. I am only human at the end of the day, some people will not like me for various reasons such as teaching style, communication style, or that I dress business casual with a balaclava. I'm wearing a balaclava to remain private. 
+I'm not getting paid but if you want to compensate me you can buy affiliate link products I suggest. I may offer other services such as private tutoring. Please be respectful and I do listen to criticism. But being disrespectful will not be tolerated as I'm not twisting your arm to attend these free classes. I am only human at the end of the day, some people will not like me for various reasons such as teaching style, communication style, or that I dress business casual with a balaclava. I'm wearing a balaclava to remain private. 
+
+I promise to:
+* Make this course as informative and entertaining as possible. 
+* Set everybody up so they can get employment in the technology sector. 
+* Keep this a friendly learning environment where we can all grow. 
+* Make sure I'm giving my 110% everyday. Unlike some university professors that already got your money in the form of tuition and don't care about teaching you can fire me at any time by leaving. 
