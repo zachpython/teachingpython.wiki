@@ -6,6 +6,9 @@ I know I've done my job well if my student applies my principles to another prog
 
 The bottom line is I'm not twisting anyone's arm to paying me. If only 1 person avoids working in the food industry my mission is complete. We're living in an interesting point in time where technology is disrupting sacred institutions such as banks and colleges. Welcome to the journey!
 
-PS 
-Breaking out of Homeostasis by Ludvig Sunstrom is an excellent book that contains career advice to future proof your career. Mikael Syding, the European Hedge Fund Manager of the decade wrote the foreword. 
+PS Some helpful, optional resources to check out:
+Breaking out of Homeostasis by Ludvig Sunstrom is an excellent book that contains career advice to future proof your career. Ludvig advocates commonplacing your knowledge which is taking notes of books you read, people you meet, and organizing it in platforms like Evernote. Mikael Syding, the European Hedge Fund Manager of the decade wrote the foreword. 
 https://amzn.to/3wrZJJK (affiliate link)
+
+50 Success Classics by Tom Butler-Bowdon summarizes books like Think and Grow Rich and 7 Habits of Highly Effective People. I especially like how he suggests books that are similar to the book he's reviewing. Reading shouldn't be confused with action. For every hour of reading you need to be spending 2 hours doing. 
+https://amzn.to/3bNA0n5 (affiliate link) 
