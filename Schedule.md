@@ -4,3 +4,5 @@ I understand some of you have jobs and I respect that. My initial proposal is on
 2. Have a brief class discussion on the topic. We will have intelligent people attending these classes, this is a great way to learn from them. 
 3. Code by yourself time. 
 4. I will be around to help debug. 
+
+I want to keep this course in an open enrollment format instead of a 6-12 month commitment. Ideally you attend as many consecutive weeks as possible but I understand some of you have lives and some of you may be curious whether Python programming is for you. 
